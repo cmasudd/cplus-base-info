@@ -1,18 +1,17 @@
-import { Mail, Globe, MapPin } from "lucide-react";
+import { Mail, Globe, Building } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Contact = () => {
   return (
-    <section id="contacto" className="py-20 bg-muted/30">
+    <section id="contacto" className="py-20 bg-background">
       <div className="container px-4">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">
-              <span className="text-primary">Contáctanos</span>
+              <span className="text-primary">Contacto</span>
             </h2>
             <p className="text-lg text-muted-foreground">
-              ¿Interesado en nuestros dispositivos o en colaborar con nosotros? 
-              Estamos aquí para ayudarte
+              Para más información sobre el proyecto o servicios de monitoreo ambiental
             </p>
           </div>
 
@@ -48,10 +47,11 @@ const Contact = () => {
 
               <div className="flex flex-col items-center text-center space-y-3">
                 <div className="bg-gradient-primary p-4 rounded-xl">
-                  <MapPin className="w-6 h-6 text-white" />
+                  <Building className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="font-semibold text-foreground">Ubicación</h3>
-                <p className="text-muted-foreground">
+                <h3 className="font-semibold text-foreground">Institución</h3>
+                <p className="text-muted-foreground text-sm">
+                  Centro C+<br />
                   Facultad de Ingeniería<br />
                   Universidad del Desarrollo
                 </p>
@@ -67,6 +67,12 @@ const Contact = () => {
                 Enviar Consulta
               </Button>
             </div>
+          </div>
+
+          <div className="mt-8 text-center">
+            <p className="text-xs text-muted-foreground">
+              Informe preparado para proyecto Línea de Bases Públicas RM - Fecha: 01/08/25
+            </p>
           </div>
         </div>
       </div>

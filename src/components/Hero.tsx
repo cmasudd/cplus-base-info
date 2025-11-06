@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
-import logoCmas from "@/assets/logo-cmas.jpg";
-import heroBg from "@/assets/hero-bg.jpg";
+import logoCmas from "@/assets/logo-proyecto.png";
+import heroImage from "@/assets/proyecto-landscape.jpg";
 
 const Hero = () => {
   const scrollToSection = (id: string) => {
@@ -13,8 +13,8 @@ const Hero = () => {
       {/* Background with overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src={heroBg} 
-          alt="Technology background" 
+          src={heroImage} 
+          alt="Paisaje Región Metropolitana" 
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 gradient-hero" />
@@ -22,7 +22,7 @@ const Hero = () => {
 
       {/* Content */}
       <div className="container relative z-10 px-4 py-20 text-center">
-        <div className="max-w-4xl mx-auto space-y-8">
+        <div className="max-w-5xl mx-auto space-y-8">
           <div className="flex justify-center mb-8">
             <img 
               src={logoCmas} 
@@ -31,31 +31,31 @@ const Hero = () => {
             />
           </div>
           
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
-            Centro de Investigación en <br />
-            <span className="text-secondary">Tecnologías para la Sociedad</span>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white leading-tight">
+            Proyecto <span className="text-secondary">Línea de Bases Públicas</span> <br />
+            Región Metropolitana
           </h1>
           
-          <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto">
-            Desarrollamos dispositivos de monitoreo ambiental de última generación 
-            para la medición y análisis de calidad del aire
+          <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto">
+            Sistema integral de monitoreo ambiental continuo para calidad de aire, 
+            agua y nivel de agua en la Región Metropolitana
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
             <Button 
               size="lg" 
               className="bg-secondary hover:bg-secondary/90 text-white font-semibold px-8"
-              onClick={() => scrollToSection("productos")}
+              onClick={() => scrollToSection("estaciones")}
             >
-              Conocer Productos
+              Ver Estaciones
             </Button>
             <Button 
               size="lg" 
               variant="outline"
               className="border-white/30 bg-white/10 hover:bg-white/20 text-white font-semibold px-8 backdrop-blur-sm"
-              onClick={() => scrollToSection("contacto")}
+              onClick={() => scrollToSection("proyecto")}
             >
-              Contactar
+              Sobre el Proyecto
             </Button>
           </div>
         </div>
