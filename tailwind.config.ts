@@ -57,6 +57,14 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "deep-blue": "hsl(var(--deep-blue))",
+        "teal-aqua": "hsl(var(--teal-aqua))",
+        "soft-green": "hsl(var(--soft-green))",
+        "light-gray": "hsl(var(--light-gray))",
+        "dark-slate": "hsl(var(--dark-slate))",
+      },
+      fontFamily: {
+        display: ["Space Grotesk", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",

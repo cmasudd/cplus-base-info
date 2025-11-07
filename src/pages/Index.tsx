@@ -1,3 +1,4 @@
+import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ProjectInfo from "@/components/ProjectInfo";
 import Stations from "@/components/Stations";
@@ -9,12 +10,15 @@ import Footer from "@/components/Footer";
 const Index = () => {
   return (
     <div className="min-h-screen">
-      <Hero />
-      <ProjectInfo />
-      <Stations />
-      <Deliverables />
-      <CenterInfo />
-      <Contact />
+      <Header />
+      <main>
+        <Hero />
+        <ProjectInfo />
+        <Stations />
+        <Deliverables />
+        <CenterInfo />
+        <Contact />
+      </main>
       <Footer />
     </div>
   );
