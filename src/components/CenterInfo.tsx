@@ -2,7 +2,7 @@ import { Microscope, Users, Award, Cpu } from "lucide-react";
 
 const CenterInfo = () => {
   return (
-    <section className="py-20 bg-muted/30">
+    <section id="centro" className="py-20 bg-muted/30">
       <div className="container px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
