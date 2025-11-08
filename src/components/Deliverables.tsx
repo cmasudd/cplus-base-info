@@ -1,7 +1,9 @@
+import { CheckCircle2, Database, MapPinned, FileText } from "lucide-react";
+
 const Deliverables = () => {
   const entregables = [
     {
-      icon: "check_circle",
+      icon: CheckCircle2,
       title: "Estaciones de Monitoreo Remoto",
       description: "13 estaciones autónomas distribuidas en la Región Metropolitana",
       items: [
@@ -11,7 +13,7 @@ const Deliverables = () => {
       ]
     },
     {
-      icon: "database",
+      icon: Database,
       title: "Visor de Datos Remotos",
       description: "Plataforma de visualización online de datos transmitidos",
       items: [
@@ -21,7 +23,7 @@ const Deliverables = () => {
       ]
     },
     {
-      icon: "location_on",
+      icon: MapPinned,
       title: "Ubicación e Instalación",
       description: "Determinación y ejecución de instalación de estaciones",
       items: [
@@ -31,7 +33,7 @@ const Deliverables = () => {
       ]
     },
     {
-      icon: "description",
+      icon: FileText,
       title: "Informes Mensuales",
       description: "Seguimiento y análisis durante 1 año",
       items: [
@@ -62,8 +64,8 @@ const Deliverables = () => {
                 className="bg-card p-8 rounded-2xl shadow-card hover:shadow-lg-custom transition-all duration-300 border border-border group"
               >
                 <div className="flex items-start gap-6">
-                  <div className="flex items-center justify-center w-14 h-14 rounded-xl flex-shrink-0 group-hover:scale-110 transition-transform duration-300" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
-                    <span className="material-symbols-outlined text-white text-3xl">{entregable.icon}</span>
+                  <div className="bg-gradient-primary p-4 rounded-xl flex-shrink-0 group-hover:scale-110 transition-transform duration-300">
+                    <entregable.icon className="w-7 h-7 text-white" />
                   </div>
                   
                   <div className="flex-1">

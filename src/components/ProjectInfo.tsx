@@ -1,19 +1,20 @@
+import { MapPin, Activity, Droplets, Wind } from "lucide-react";
 import mapaEstaciones from "@/assets/mapa-estaciones.jpg";
 
 const ProjectInfo = () => {
   const objetivos = [
     {
-      icon: "air",
+      icon: Wind,
       title: "Calidad de Aire",
       description: "6 estaciones autónomas para monitoreo continuo de parámetros de calidad de aire con sensores de PM10/2.5, CO2, CO, NO2, NO, O3, SO2 y TVOC."
     },
     {
-      icon: "water_drop",
+      icon: Droplets,
       title: "Nivel de Agua",
       description: "5 estaciones autónomas para monitoreo continuo de nivel de agua con sensores de profundidad y transmisión remota de datos."
     },
     {
-      icon: "monitoring",
+      icon: Activity,
       title: "Calidad de Agua",
       description: "2 estaciones autónomas para monitoreo continuo de parámetros de calidad de agua: pH, conductividad y temperatura."
     }
@@ -72,8 +73,8 @@ const ProjectInfo = () => {
                 key={index}
                 className="bg-card p-8 rounded-2xl shadow-card hover:shadow-lg-custom transition-all duration-300 border border-border"
               >
-                <div className="flex items-center justify-center w-16 h-16 rounded-xl mb-6" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
-                  <span className="material-symbols-outlined text-white text-4xl">{objetivo.icon}</span>
+                <div className="bg-gradient-primary p-4 rounded-xl w-fit mb-6">
+                  <objetivo.icon className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-foreground mb-3">
                   {objetivo.title}
@@ -87,7 +88,7 @@ const ProjectInfo = () => {
 
           <div className="bg-muted/50 rounded-xl p-8 border border-border">
             <div className="flex items-start gap-4">
-              <span className="material-symbols-outlined text-primary text-3xl flex-shrink-0 mt-1">location_on</span>
+              <MapPin className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
               <div>
                 <h4 className="text-lg font-semibold text-foreground mb-3">
                   Ubicaciones de Monitoreo

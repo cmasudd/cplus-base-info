@@ -1,3 +1,5 @@
+import { Microscope, Users, Award, Cpu } from "lucide-react";
+
 const CenterInfo = () => {
   return (
     <section className="py-20 bg-muted/30">
@@ -14,8 +16,8 @@ const CenterInfo = () => {
 
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-card p-8 rounded-2xl shadow-card border border-border">
-              <div className="flex items-center justify-center w-14 h-14 rounded-xl mb-6" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
-                <span className="material-symbols-outlined text-white text-3xl">school</span>
+              <div className="bg-gradient-primary p-4 rounded-xl w-fit mb-6">
+                <Award className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-3">Universidad del Desarrollo</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
@@ -26,8 +28,8 @@ const CenterInfo = () => {
             </div>
 
             <div className="bg-card p-8 rounded-2xl shadow-card border border-border">
-              <div className="flex items-center justify-center w-14 h-14 rounded-xl mb-6" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
-                <span className="material-symbols-outlined text-white text-3xl">psychology</span>
+              <div className="bg-gradient-primary p-4 rounded-xl w-fit mb-6">
+                <Cpu className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-xl font-bold text-foreground mb-3">Centro C+</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
@@ -40,8 +42,8 @@ const CenterInfo = () => {
 
           <div className="bg-card p-8 rounded-2xl shadow-card border border-border mb-8">
             <div className="flex items-start gap-6">
-              <div className="flex items-center justify-center w-14 h-14 rounded-xl flex-shrink-0" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
-                <span className="material-symbols-outlined text-white text-3xl">science</span>
+              <div className="bg-gradient-primary p-4 rounded-xl flex-shrink-0">
+                <Microscope className="w-8 h-8 text-white" />
               </div>
               <div>
                 <h3 className="text-xl font-bold text-foreground mb-3">
@@ -85,8 +87,8 @@ const CenterInfo = () => {
 
           <div className="bg-card p-8 rounded-2xl shadow-card border border-border">
             <div className="flex items-start gap-6">
-              <div className="flex items-center justify-center w-14 h-14 rounded-xl flex-shrink-0" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
-                <span className="material-symbols-outlined text-white text-3xl">groups</span>
+              <div className="bg-gradient-primary p-4 rounded-xl flex-shrink-0">
+                <Users className="w-8 h-8 text-white" />
               </div>
               <div>
                 <h3 className="text-xl font-bold text-foreground mb-3">

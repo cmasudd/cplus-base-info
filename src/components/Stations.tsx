@@ -124,8 +124,10 @@ const Stations = () => {
 
           <div className="mt-12 p-6 bg-card rounded-xl border border-border shadow-card">
             <div className="flex items-start gap-4">
-              <div className="flex items-center justify-center w-12 h-12 rounded-lg flex-shrink-0" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
-                <span className="material-symbols-outlined text-white text-2xl">info</span>
+              <div className="bg-gradient-primary p-3 rounded-lg flex-shrink-0">
+                <svg className="w-6 h-6 text-white" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
+                  <path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-2">Pruebas y Validación</h4>
