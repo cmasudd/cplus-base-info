@@ -1,9 +1,7 @@
 import { Mail, Globe, Building } from "lucide-react";
 import { Button } from "@/components/ui/button";
-
 const Contact = () => {
-  return (
-    <section id="contacto" className="py-20 bg-background">
+  return <section id="contacto" className="py-20 bg-background">
       <div className="container px-4">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
@@ -22,10 +20,7 @@ const Contact = () => {
                   <Mail className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="font-semibold text-foreground">Email</h3>
-                <a 
-                  href="mailto:cmas@udd.cl" 
-                  className="text-primary hover:text-primary/80 transition-colors"
-                >
+                <a href="mailto:cmas@udd.cl" className="text-primary hover:text-primary/80 transition-colors">
                   cmas@udd.cl
                 </a>
               </div>
@@ -35,14 +30,7 @@ const Contact = () => {
                   <Globe className="w-6 h-6 text-white" />
                 </div>
                 <h3 className="font-semibold text-foreground">Sitio Web</h3>
-                <a 
-                  href="https://cmas.udd.cl/" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-primary hover:text-primary/80 transition-colors"
-                >
-                  www.cmas.udd.cl
-                </a>
+                <a href="https://cmas.udd.cl/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 transition-colors">cmas.udd.cl</a>
               </div>
 
               <div className="flex flex-col items-center text-center space-y-3">
@@ -59,11 +47,7 @@ const Contact = () => {
             </div>
 
             <div className="mt-10 text-center">
-              <Button 
-                size="lg"
-                className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8"
-                onClick={() => window.location.href = 'mailto:cmas@udd.cl'}
-              >
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8" onClick={() => window.location.href = 'mailto:cmas@udd.cl'}>
                 Enviar Consulta
               </Button>
             </div>
@@ -76,8 +60,6 @@ const Contact = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Contact;
