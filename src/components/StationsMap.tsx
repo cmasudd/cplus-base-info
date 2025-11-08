@@ -146,27 +146,29 @@ const StationsMap = () => {
         style={{ height: '100%', width: '100%' }}
         scrollWheelZoom={true}
       >
-        <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-        />
-        {stations.map((station, index) => (
-          <Marker
-            key={index}
-            position={station.position}
-            icon={station.type === 'air' ? airIcon : station.type === 'water' ? waterIcon : levelIcon}
-          >
-            <Popup>
-              <div className="p-2">
-                <h3 className="font-bold text-deep-blue mb-1">{station.name}</h3>
-                <p className="text-sm text-dark-slate">{station.description}</p>
-                <p className="text-xs text-gray-500 mt-2">
-                  {station.position[0].toFixed(4)}°, {station.position[1].toFixed(4)}°
-                </p>
-              </div>
-            </Popup>
-          </Marker>
-        ))}
+        <>
+          <TileLayer
+            attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          />
+          {stations.map((station, index) => (
+            <Marker
+              key={index}
+              position={station.position}
+              icon={station.type === 'air' ? airIcon : station.type === 'water' ? waterIcon : levelIcon}
+            >
+              <Popup>
+                <div className="p-2">
+                  <h3 className="font-bold text-deep-blue mb-1">{station.name}</h3>
+                  <p className="text-sm text-dark-slate">{station.description}</p>
+                  <p className="text-xs text-gray-500 mt-2">
+                    {station.position[0].toFixed(4)}°, {station.position[1].toFixed(4)}°
+                  </p>
+                </div>
+              </Popup>
+            </Marker>
+          ))}
+        </>
       </MapContainer>
     </div>
   );
