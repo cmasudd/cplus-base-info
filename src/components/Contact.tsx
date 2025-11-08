@@ -1,4 +1,3 @@
-import { Mail, Globe, Building } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Contact = () => {
@@ -18,8 +17,8 @@ const Contact = () => {
           <div className="bg-card rounded-2xl shadow-card p-8 md:p-12 border border-border">
             <div className="grid md:grid-cols-3 gap-8">
               <div className="flex flex-col items-center text-center space-y-3">
-                <div className="bg-gradient-primary p-4 rounded-xl">
-                  <Mail className="w-6 h-6 text-white" />
+                <div className="flex items-center justify-center w-14 h-14 rounded-xl" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
+                  <span className="material-symbols-outlined text-white text-3xl">mail</span>
                 </div>
                 <h3 className="font-semibold text-foreground">Email</h3>
                 <a 
@@ -31,8 +30,8 @@ const Contact = () => {
               </div>
 
               <div className="flex flex-col items-center text-center space-y-3">
-                <div className="bg-gradient-primary p-4 rounded-xl">
-                  <Globe className="w-6 h-6 text-white" />
+                <div className="flex items-center justify-center w-14 h-14 rounded-xl" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
+                  <span className="material-symbols-outlined text-white text-3xl">language</span>
                 </div>
                 <h3 className="font-semibold text-foreground">Sitio Web</h3>
                 <a 
@@ -46,8 +45,8 @@ const Contact = () => {
               </div>
 
               <div className="flex flex-col items-center text-center space-y-3">
-                <div className="bg-gradient-primary p-4 rounded-xl">
-                  <Building className="w-6 h-6 text-white" />
+                <div className="flex items-center justify-center w-14 h-14 rounded-xl" style={{ background: 'linear-gradient(135deg, hsl(204 83% 22%), hsl(168 56% 54%))' }}>
+                  <span className="material-symbols-outlined text-white text-3xl">apartment</span>
                 </div>
                 <h3 className="font-semibold text-foreground">Institución</h3>
                 <p className="text-muted-foreground text-sm">
