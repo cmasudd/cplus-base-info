@@ -36,7 +36,7 @@ const Contact = () => {
                 </div>
                 <h3 className="font-semibold text-foreground">Sitio Web</h3>
                 <a 
-                  href="https://www.cmas.udd.cl" 
+                  href="https://cmas.udd.cl/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-primary hover:text-primary/80 transition-colors"
